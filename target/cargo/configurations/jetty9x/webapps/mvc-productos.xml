@@ -1,0 +1,8 @@
+<?xml version="1.0"  encoding="UTF-8"?>
+<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "http://www.eclipse.org/jetty/configure.dtd">
+<Configure class="org.eclipse.jetty.webapp.WebAppContext">
+  <Set name="contextPath">/mvc-productos</Set>
+  <Set name="war">C:\Users\Yeremy Silva\Documents\GitHub\mvc-productos\target\mvc-productos.war</Set>
+  <Set name="extractWAR">true</Set>
+  <Set name="defaultsDescriptor"><SystemProperty name="config.home" default="."/>/etc/webdefault.xml</Set>
+</Configure>

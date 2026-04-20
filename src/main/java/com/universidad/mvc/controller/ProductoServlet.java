@@ -23,11 +23,21 @@ public class ProductoServlet extends HttpServlet {
 		}
 
 		switch (accion) {
-			case "listar" -> listar(req, resp);
-			case "formulario" -> mostrarFormulario(req, resp);
-			case "editar" -> mostrarEdicion(req, resp);
-			case "eliminar" -> eliminar(req, resp);
-			default -> resp.sendError(404);
+			case "listar":
+				listar(req, resp);
+				break;
+			case "formulario":
+				mostrarFormulario(req, resp);
+				break;
+			case "editar":
+				mostrarEdicion(req, resp);
+				break;
+			case "eliminar":
+				eliminar(req, resp);
+				break;
+			default:
+				resp.sendError(404);
+				break;
 		}
 	}
 
